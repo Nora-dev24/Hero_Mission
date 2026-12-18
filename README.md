@@ -4,7 +4,7 @@ A Flutter mobile application where children experience tasks as exciting game **
 
 > Team project built by a team of 5 · Flutter · Firebase
 >
-> **My Role:** Mobile App Front-End, UI & Themes
+> **My Role:** Mobile App Front-End & UI
 
 ---
 
@@ -247,13 +247,13 @@ Firestore access is restricted so that **each parent can only read and write the
 
 ## 👩‍💻 My Role & Contributions
 
-**Mobile App Front-End, UI & Themes**
+**Mobile App Front-End & UI**
 
-- **Themes & Design System:** Built the child dark game-mode theme and clean parent light theme with consistent colors, typography, and custom reusable widgets.
+- **Dual Theme & Design System:** Built the child dark game-mode theme and clean parent light theme with consistent colors, typography, and custom reusable widgets.
 - **Child & Auth Screens:** Developed the splash, login, role selection, missions, rewards shop, profile, and celebration screens.
 - **Parent Dashboard UI:** Designed and built the parent management interfaces for creating tasks, approving missions, and tracking child progress.
 
-## Team
+## 👥 Team
 - Amani Rabeea — [@Amani20f](https://github.com/Amani20f)
 - Noor Abdullah — [@noorbam](https://github.com/noorbam)
 - Nora Omar — [@Nora-dev24](https://github.com/Nora-dev24)
